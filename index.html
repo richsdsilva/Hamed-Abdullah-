@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1b1035">
+<title>Snack</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stage">
+    <h1>SNACK</h1>
+    <div class="hud">
+      <div>
+        <span class="label">Score</span>
+        <span class="score" id="score">0</span>
+      </div>
+      <div>
+        <span class="label">Best</span>
+        <span class="best" id="best">0</span>
+      </div>
+    </div>
+
+    <div class="board-wrap">
+      <canvas id="game"></canvas>
+      <div class="overlay" id="startOverlay">
+        <h2>Ready to snack?</h2>
+        <p>Pick a mode, then start.</p>
+        <div class="modes" id="startModes">
+          <span class="mode-label">Mode</span>
+          <button class="mode-btn" data-mode="normal">Normal <small>Walls &amp; tail can kill you</small></button>
+          <button class="mode-btn" data-mode="portals">Portals <small>Walls wrap — only tail kills</small></button>
+          <button class="mode-btn" data-mode="peaceful">Peaceful <small>Nothing can kill you</small></button>
+        </div>
+        <button class="btn" id="startBtn">Start Game</button>
+      </div>
+      <div class="overlay" id="overOverlay">
+        <h2>Game Over</h2>
+        <p>Score: <span id="finalScore">0</span></p>
+        <div class="modes" id="overModes">
+          <span class="mode-label">Mode</span>
+          <button class="mode-btn" data-mode="normal">Normal <small>Walls &amp; tail can kill you</small></button>
+          <button class="mode-btn" data-mode="portals">Portals <small>Walls wrap — only tail kills</small></button>
+          <button class="mode-btn" data-mode="peaceful">Peaceful <small>Nothing can kill you</small></button>
+        </div>
+        <button class="btn" id="restartBtn">Play Again</button>
+      </div>
+    </div>
+
+    <p class="hint">
+      <b>Keyboard:</b> Arrow keys or WASD &nbsp;•&nbsp; <b>Touch:</b> swipe to steer
+    </p>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
